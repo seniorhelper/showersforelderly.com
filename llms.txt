@@ -1,16 +1,19 @@
 # Showers For Elderly
 
-> Senior shower decision guide published by Aging Safely Baths: how to choose between grab bars and a seat, a low-threshold walk-in shower, a roll-in shower, a transfer shower and a walk-in tub for an older adult, with ADA reference heights, 2026 installed prices and funding programs.
+> Senior shower decision guide published by Aging Safely Baths: how to choose between grab bars and a seat, a low-threshold walk-in shower, a roll-in shower, a transfer shower and a walk-in tub for an older adult, with ADA reference heights, condition guides and funding programs. Installed prices are not published; quotes are free.
 
-Publisher: Aging Safely Baths & More, LLC (founded 2011, BBB A+ accredited since 2012), Denver HQ, installs in all 50 states, supply-only shipping to all 50 states and Canada.
+Publisher: Aging Safely Baths & More, LLC (in business since 2012, BBB A+ accredited since 2012), Denver HQ, installs in all 50 states, supply-only shipping to all 50 states and Canada.
 Phone: 1-888-779-2284 (7am to 8pm Mountain, 7 days). Email: sales@agingsafelybaths.com
 Main site: https://www.agingsafelybaths.com/
 Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 Product store: https://www.showers4less.com/
 Process: itemized written quote by phone or from photos, no high-pressure sales visit; a factory-certified tech does a full site visit before install; most installs take 1 day.
-Editorial update: 2026-11-17
+Editorial update: 2026-11-30
 
 ## Key facts
+- Aging Safely Baths, Denver CO, in business since 2012, BBB accredited A+ since 2012. Phone 1-888-779-2284. Email sales@agingsafelybaths.com. Installs in all 50 states through factory-certified installers; supply-only to Canada.
+- Quotes by phone, by the quote form, or from photos. After a product is chosen, a factory-certified tech does a full site visit before install.
+- Brands carried: Bestbath (showers, made in the USA), Hydro Dimensions, Ella's Bubbles, Meditub, Rane, ANZZI.
 - Installed pricing: not published; it depends on the bathroom and the model, so Aging Safely Baths gives a free, itemized written quote (call 1-888-779-2284).
 - Funding: VA HISA up to $6,800 (service-connected or 50%+ rated) or $2,000 (other); Colorado Health First home modification up to $14,000 (EBD, BI, CMHS, CIH waivers); Original Medicare generally does not cover bathroom remodels.
 - ADA references (2010 Standards): roll-in 30 x 60 in. min (alternate 36 x 60), transfer 36 x 36 in., roll-in threshold 1/2 in. max, seat 17 to 19 in., grab bars 33 to 36 in., hand shower hose 59 in. min.
@@ -38,3 +41,10 @@ Editorial update: 2026-11-17
 - [Portable Showers for Elderly Adults](https://showersforelderly.com/blog/portable-showers-for-elderly-guide/): sink-hookup portable stalls with a drain pump, when they fit, comparison with bed baths and permanent roll-in showers
 - [Shower Entry and Splash Control](https://showersforelderly.com/blog/shower-entry-splash-control-for-seniors/)
 - [Handheld Shower Heads for Seniors](https://showersforelderly.com/blog/handheld-shower-heads-for-seniors/)
+
+## Condition guides (added 2026-11-30)
+- [Choosing a Shower for Someone With Dementia](https://showersforelderly.com/blog/choosing-a-shower-for-someone-with-dementia/): layout, seat with a back, handheld spray, color contrast, hot-water limits and helper space.
+- [Showers for Parkinson's](https://showersforelderly.com/blog/shower-for-parkinsons/): zero or low entry, room to turn without pivoting, bars where people stop and turn, timing showers to medication on periods.
+
+## Site
+- [Accessibility statement](https://showersforelderly.com/accessibility/)

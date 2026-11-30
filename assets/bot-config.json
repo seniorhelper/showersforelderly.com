@@ -1,0 +1,299 @@
+{
+ "character": {
+  "name": "Theo",
+  "role": "Senior shower planning guide",
+  "greeting": "Hello, I'm Theo. I help families sort out showers for older adults: entry height, seats, grab bars and roll-in options. What would you like to know?",
+  "bubble": "Hi, I'm Theo. Planning a shower for someone older?",
+  "colors": {
+   "skin": "#8d5a3c",
+   "hair": "#2b2b2b",
+   "outfit": "#0f4e73",
+   "accent": "#0aa89a"
+  },
+  "hairStyle": "short",
+  "accessory": "glasses",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#quote",
+ "quickReplies": [
+  "Which shower fits my parent?",
+  "Shower for dementia",
+  "Shower for Parkinson's",
+  "Grab bar heights",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Which shower fits my parent?",
+  "How do quotes work?",
+  "Does Medicare help?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "which-shower",
+   "patterns": [
+    "which shower fits my parent",
+    "best shower for elderly",
+    "what shower is best for seniors",
+    "help me pick a shower"
+   ],
+   "answer": "It depends on how the person moves today. Steady walkers often do well with grab bars, a seat and a handheld spray. Cane or walker users usually need a low-threshold walk-in shower. Wheelchair or shower chair users need a roll-in shower. The <a href=\"/\">shower fit finder on our home page</a> walks you through it.",
+   "followups": [
+    "Roll-in shower sizes",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "dementia-shower",
+   "patterns": [
+    "shower for dementia",
+    "dementia shower layout",
+    "alzheimers shower",
+    "shower for someone with memory loss"
+   ],
+   "answer": "For dementia, focus on a handheld spray started at the feet, a seat with a back, a single-lever control with a hot-water limit, and bars that stand out in color from the walls. See <a href=\"/blog/choosing-a-shower-for-someone-with-dementia/\">choosing a shower for someone with dementia</a>.",
+   "followups": [
+    "Shower seat height",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "parkinsons-shower",
+   "patterns": [
+    "shower for parkinsons",
+    "parkinsons disease shower",
+    "freezing in the shower",
+    "parkinsons bathroom"
+   ],
+   "answer": "For Parkinson's, look for little or no curb, room to walk straight in without pivoting, a bench with a back, and bars where the person stops and turns. Many people find showering easier when medication is working best; ask the care team. Read <a href=\"/blog/shower-for-parkinsons/\">showers for Parkinson's</a>.",
+   "followups": [
+    "Grab bar heights",
+    "Roll-in shower sizes"
+   ]
+  },
+  {
+   "id": "rollin-sizes",
+   "patterns": [
+    "roll-in shower sizes",
+    "choosing a roll-in shower",
+    "roll in shower dimensions",
+    "how big is a roll in shower"
+   ],
+   "answer": "The ADA reference for a roll-in shower is at least 30 x 60 inches (or 36 x 60 for the alternate layout) with a threshold of 1/2 inch or less. Our <a href=\"/choosing-a-roll-in-shower-for-elderly/\">roll-in shower guide</a> shows how to measure.",
+   "followups": [
+    "Rolling shower chair",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "low-threshold",
+   "patterns": [
+    "low threshold shower vs tub",
+    "low curb shower",
+    "is a low threshold shower better than a tub"
+   ],
+   "answer": "A low-threshold shower swaps the high tub wall for a small curb, which suits many cane and walker users. Compare them in <a href=\"/low-threshold-showers-vs-standard-tubs/\">low-threshold showers vs standard tubs</a>.",
+   "followups": [
+    "Tub to shower conversion",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "ada-showers",
+   "patterns": [
+    "ada shower requirements",
+    "ada compliant shower",
+    "ada shower dimensions",
+    "ada transfer shower"
+   ],
+   "answer": "Our <a href=\"/ada-compliant-showers/\">ADA shower planning page</a> lists the 2010 ADA reference sizes for roll-in and 36 x 36 inch transfer showers, seat heights and control placement. Homes are not required to meet ADA, but the numbers are a useful guide.",
+   "followups": [
+    "Grab bar heights",
+    "Shower seat height"
+   ]
+  },
+  {
+   "id": "barrier-free",
+   "patterns": [
+    "barrier free shower",
+    "curbless shower",
+    "zero entry shower",
+    "no curb shower"
+   ],
+   "answer": "A barrier-free or curbless shower has no step at the entry. Water control comes from the pan slope, the drain and sometimes a collapsible water dam. See <a href=\"/barrier-free-showers/\">barrier-free showers</a>.",
+   "followups": [
+    "Splash control",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "tub-to-shower",
+   "patterns": [
+    "tub to shower conversion",
+    "replace tub with shower",
+    "convert bathtub to shower",
+    "remove my tub"
+   ],
+   "answer": "Many families replace an old tub with a low-threshold or roll-in shower in the same space. Our <a href=\"/tub-to-shower-conversions-for-seniors/\">tub-to-shower conversion guide</a> covers what changes and what to measure.",
+   "followups": [
+    "How do quotes work?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "costs",
+   "patterns": [
+    "how much does a senior shower cost",
+    "shower cost",
+    "affordable walk in shower",
+    "price of a walk in shower"
+   ],
+   "answer": "We don't publish installed prices because the cost depends on the bathroom and the product. You can get a free, itemized written quote at {phone} or {quote}. Our <a href=\"/affordable-walk-in-showers-for-seniors/\">cost planning page</a> explains what drives the price and where help may come from.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "seat-height",
+   "patterns": [
+    "shower seat height",
+    "shower bench",
+    "what height shower bench",
+    "shower seat for elderly"
+   ],
+   "answer": "The ADA range for a shower seat is 17 to 19 inches high. Match the chair the person rises from most easily. More in the <a href=\"/blog/shower-benches-for-elderly/\">shower bench guide</a>.",
+   "followups": [
+    "Grab bar heights",
+    "Shower for dementia"
+   ]
+  },
+  {
+   "id": "rolling-chair",
+   "patterns": [
+    "rolling shower chair",
+    "shower wheelchair",
+    "commode shower chair",
+    "shower chair with wheels"
+   ],
+   "answer": "A rolling shower chair needs a roll-in shower with a very low threshold and a clear route from the bedroom. See the <a href=\"/blog/rolling-shower-chair-guide/\">rolling shower chair guide</a>.",
+   "followups": [
+    "Roll-in shower sizes",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "grab-bars",
+   "patterns": [
+    "grab bar heights",
+    "where do grab bars go",
+    "grab bar placement shower",
+    "how high should grab bars be"
+   ],
+   "answer": "The ADA reference height for grab bars is 33 to 36 inches, and every bar needs solid backing, not drywall anchors. Our <a href=\"/blog/grab-bar-placement-for-senior-showers/\">grab bar placement guide</a> maps each wall.",
+   "followups": [
+    "Shower seat height",
+    "Handheld shower"
+   ]
+  },
+  {
+   "id": "handheld",
+   "patterns": [
+    "handheld shower",
+    "hand held shower head",
+    "shower wand",
+    "handheld shower hose length"
+   ],
+   "answer": "A handheld shower on a slide bar lets someone wash while seated. The ADA calls for a hose at least 59 inches long. See <a href=\"/blog/handheld-shower-heads-for-seniors/\">handheld shower heads for seniors</a>.",
+   "followups": [
+    "Shower seat height",
+    "Water temperature"
+   ]
+  },
+  {
+   "id": "portable",
+   "patterns": [
+    "portable shower",
+    "portable shower for elderly",
+    "shower without plumbing",
+    "temporary shower"
+   ],
+   "answer": "Portable showers can fill a gap when a full shower isn't possible yet. Our <a href=\"/blog/portable-showers-for-elderly-guide/\">portable shower guide</a> explains how they work and their limits.",
+   "followups": [
+    "Tub to shower conversion",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "splash",
+   "patterns": [
+    "splash control",
+    "water on the floor",
+    "shower water dam",
+    "keep water in a curbless shower"
+   ],
+   "answer": "Open entries need the right floor slope, drain and sometimes a collapsible water dam or weighted curtain. Read <a href=\"/blog/shower-entry-splash-control-for-seniors/\">shower entry and splash control</a>.",
+   "followups": [
+    "Curbless shower",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "caregiver",
+   "patterns": [
+    "caregiver assisted shower",
+    "helping someone shower",
+    "room for a caregiver",
+    "two person shower help"
+   ],
+   "answer": "A helper needs room beside the seat and controls they can reach without stepping into the spray. Our <a href=\"/blog/caregiver-assisted-shower-planning/\">caregiver-assisted shower planning guide</a> covers the layout.",
+   "followups": [
+    "Handheld shower",
+    "Shower for dementia"
+   ]
+  },
+  {
+   "id": "checklist",
+   "patterns": [
+    "bathroom checklist",
+    "bathroom safety checklist",
+    "what should i check in the bathroom",
+    "home check for older adults"
+   ],
+   "answer": "Start with our <a href=\"/blog/bathroom-safety-checklist-for-older-adults/\">bathroom checklist for older adults</a>. It's a starting point, and an occupational therapist can do a fuller check.",
+   "followups": [
+    "Grab bar heights",
+    "Which shower fits my parent?"
+   ]
+  },
+  {
+   "id": "walkin-showers",
+   "patterns": [
+    "walk in shower for seniors",
+    "walk-in shower options",
+    "senior walk in shower"
+   ],
+   "answer": "Walk-in showers for seniors range from low-curb pans to fully curbless designs, with seats and grab bars. See <a href=\"/walk-in-showers-for-seniors/\">walk-in showers for seniors</a>.",
+   "followups": [
+    "Low threshold shower vs tub",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "water-temp",
+   "patterns": [
+    "water temperature",
+    "hot water scald",
+    "how hot should shower water be",
+    "anti scald valve"
+   ],
+   "answer": "The U.S. Consumer Product Safety Commission recommends setting the water heater at 120 degrees Fahrenheit. A pressure-balancing or thermostatic valve with a limit stop adds another layer. Always test the water first.",
+   "followups": [
+    "Handheld shower",
+    "Shower for dementia"
+   ]
+  }
+ ]
+}
