@@ -62,3 +62,6 @@ footer .footer-inner .bbb-fbrand{margin-bottom:.85rem}
 .bbb-why-sfe li{margin-bottom:.35rem}
 .bbb-why-sfe a:not(.bbb-seal){color:#087da1;text-decoration:underline}
 
+
+@media(max-width:760px){.header-actions a,.home-global-header .header-actions a{white-space:nowrap;font-size:.98rem}.masthead{gap:10px!important}.menu-toggle,.home-global-header .menu-toggle{min-height:44px;min-width:62px;padding:8px 11px;border:2px solid #0b2e40;border-radius:8px;background:#fff;color:#0b2e40;font-weight:700;font-size:.95rem}.site-logo img{max-width:35vw;height:auto}}
+@media(max-width:560px){.site-logo,.home-global-header .site-logo{flex:0 0 140px!important}.site-logo img,.home-global-header .site-logo img{width:140px!important;max-width:140px}}

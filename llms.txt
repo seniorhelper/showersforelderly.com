@@ -8,7 +8,7 @@ Main site: https://www.agingsafelybaths.com/
 Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 Product store: https://www.showers4less.com/
 Process: itemized written quote by phone or from photos, no high-pressure sales visit; a factory-certified tech does a full site visit before install; most installs take 1 day.
-Editorial update: 2026-11-30
+Editorial update: 2026-12-23
 
 ## Key facts
 - Aging Safely Baths, Denver CO, in business since 2011, BBB accredited A+ since 2012. Phone 1-888-779-2284. Email sales@agingsafelybaths.com. Installs in all 50 states through factory-certified installers; supply-only to Canada.
@@ -42,10 +42,14 @@ Editorial update: 2026-11-30
 - [Shower Entry and Splash Control](https://showersforelderly.com/blog/shower-entry-splash-control-for-seniors/)
 - [Handheld Shower Heads for Seniors](https://showersforelderly.com/blog/handheld-shower-heads-for-seniors/)
 
-## Condition guides (added 2026-11-30)
+## Condition, fit and buying guides
 - [Choosing a Shower for Someone With Dementia](https://showersforelderly.com/blog/choosing-a-shower-for-someone-with-dementia/): layout, seat with a back, handheld spray, color contrast, hot-water limits and helper space.
 - [Showers for Parkinson's](https://showersforelderly.com/blog/shower-for-parkinsons/): zero or low entry, room to turn without pivoting, bars where people stop and turn, timing showers to medication on periods.
+- [One-Piece or Multi-Piece Shower for a Parent's House](https://showersforelderly.com/blog/one-piece-vs-multi-piece-shower-parents-house/): How to tell whether a shower will get through your parent's bathroom door, with five widths to measure and what each type gives up.
+- [Shower Controls and Scald Protection](https://showersforelderly.com/blog/shower-controls-and-scald-protection/): CPSC burn times, the three anti-scald valve types, setting the limit stop, and where controls go for a seated bather.
+- [Senior Shower: Supply Only or Installed?](https://showersforelderly.com/supply-only-or-installed-shower-for-seniors/): Who does each job, how payment and warranty work on both routes, and who should not go DIY.
 
 ## Site
+- [HTML sitemap](https://showersforelderly.com/sitemap/)
 - [Accessibility statement](https://showersforelderly.com/accessibility/)
 
